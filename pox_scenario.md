@@ -9,7 +9,7 @@ It is necessary to download the filesystem and place it in filesystems/rootfs_lx
 
 In order to start this scenario, follow these commands:
 * Create the scenario: `sudo vnx -f pox_scenario.xml -v -t`
-* Configurate scenario: `sudo vnx -f pox_scenario.xml -x start-all`
+* Configure scenario: `sudo vnx -f pox_scenario.xml -x start-all`
 * Connect clients:
      1. `sudo vnx -f pox_scenario.xml -x connect-c1`
      1. `sudo vnx -f pox_scenario.xml -x connect-c2`
