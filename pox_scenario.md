@@ -18,7 +18,7 @@ In order to start this scenario, follow these commands:
 When you create the scenario, vnx deploys the following architecture:
 [Insert VNX show-map]
 
-The VMsof the scenario are LXC and are:
+The VMs of the scenario are LXC and are:
 * Cloud: has routing function in order to connect residential network with Internet.
 * dhcp: has DHCP function in order to give IP to clients in residential network.
 * clients: residential network clients.
