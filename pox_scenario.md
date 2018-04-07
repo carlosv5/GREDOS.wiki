@@ -5,6 +5,8 @@ This scenario deploy clients and cloud side except from the Banana Pi (physical)
 
 The purpose of this scenario is understands the concept of the Project with a simple SDN controller as Pox.
 
+It is necessary to download the filesystem and place it in filesystems/rootfs_lxc64_sdn. [Add instrucctions to download filesystem]
+
 In order to start this scenario, follow these commands:
 * Create the scenario: `sudo vnx -f pox_scenario.xml -v -t`
 * Configurate scenario: `sudo vnx -f pox_scenario.xml -x start-all`
