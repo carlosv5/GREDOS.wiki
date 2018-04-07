@@ -1,4 +1,4 @@
-# Pox scenario
+# Floodlight virtual scenario
 
 ***
 This scenario deploy clients and cloud side and Banana Pi OVS. Uses Floodlight as SDN controller.
