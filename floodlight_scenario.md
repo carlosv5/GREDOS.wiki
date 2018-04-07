@@ -9,7 +9,7 @@ It is necessary to download the filesystem and place it in filesystems/rootfs_lx
 
 In order to start this scenario, follow these commands:
 * Create the scenario: `sudo vnx -f floodlight_scenario.xml -v -t`
-* Configurate scenario: `sudo vnx -f floodlight_scenario.xml -x start-all`
+* Configure scenario: `sudo vnx -f floodlight_scenario.xml -x start-all`
 * Up interfaces in clients:
      1. `sudo vnx -f floodlight_scenario.xml -x up-c1`
      1. `sudo vnx -f floodlight_scenario.xml -x up-c2`
