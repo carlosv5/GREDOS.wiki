@@ -1,7 +1,7 @@
 # Floodlight scenario
 
 ***
-this scenario deploy clients and cloud side except from the Banana Pi (physical). Uses Floodlight as SDN controllers. Beware of interfaces connections.
+This scenario deploy clients and cloud side except from the Banana Pi (physical). Uses Floodlight as SDN controllers. Beware of interfaces connections.
 
 The purpose of this scenario is understands the concept of the Project using a complex SDN controller application developped in Java for Floodlight and the connections with Banana Pi Residential Gateway. It also addes the ManagementLayer code.
 
