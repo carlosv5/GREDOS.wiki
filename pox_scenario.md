@@ -23,6 +23,8 @@ The VMs of the scenario are LXC and they are:
 * Dhcp: it has DHCP function in order to give IP to clients in residential network.
 * Clients: residential network clients.
 
+OVS s1 and s2 represent the Banana Pi connection
+
 The following diagram explains better the scenario:
 ![Pox_nofiber](https://github.com/carlosv5/GREDOS/blob/master/img/pox_scenario_nofiber.png)
 
