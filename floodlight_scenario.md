@@ -1,11 +1,11 @@
 # Floodlight scenario
 
 ***
-This scenario deploy clients and cloud side except from the Banana Pi (physical). Uses Floodlight as SDN controllers. Beware of interfaces connections.
+This scenario deploy clients and cloud side except from the Banana Pi (physical). Uses the GREDOS project's network application in Floodlight as SDN controller.
 
-The purpose of this scenario is understands the concept of the Project using a complex SDN controller application developped in Java for Floodlight and the connections with Banana Pi Residential Gateway. It also addes the ManagementLayer code.
+The purpose of this scenario is understanding the concept of the project using a complex SDN controller application developed in Java for Floodlight and the connections with Banana Pi Residential Gateway. It also addes the ManagementLayer code to run the server side of client's applications.
 
-It is necessary to download the filesystem and place it in filesystems/rootfs_lxc64_sdn. [Add instrucctions to download filesystem]
+It is necessary to download the filesystem and place it in filesystems/rootfs_lxc64_sdn. [TODO]
 
 In order to start this scenario, follow these commands:
 * Create the scenario: `sudo vnx -f floodlight_scenario.xml -v -t`
@@ -14,22 +14,19 @@ In order to start this scenario, follow these commands:
      1. `sudo vnx -f floodlight_scenario.xml -x up-c1`
      1. `sudo vnx -f floodlight_scenario.xml -x up-c2`
      1. `sudo vnx -f floodlight_scenario.xml -x up-c3`
-<<<<<<<<<<<<<<<TODO: HAY QUE AÑADIR ESTOS COMANDOS AL XML>>>>>>>>>>>>>>
 
 When you create the scenario, vnx deploys the following architecture:
-[Insert VNX show-map]
+![Floodlight_vnx](https://github.com/carlosv5/GREDOS/blob/master/img/floodlight_vnx.png)
 
-The VMs of the scenario are LXC and are:
-* Cloud: has routing function in order to connect residential network with Internet and relays dhcp requests.
-* dhcp: has DHCP function in order to give IP to clients in residential network.
-* clients: residential network clients.
+The VMs of the scenario are LXC and they are:
+* Cloud: it has the routing, DHCP Relay, NAT, ManagementLayer of apps and SDN Floodlight controller functions.
+* Dhcp: it has DHCP function in order to give IP to clients in residential network.
+* Clients: residential network clients.
 
-Configuration create VLANs (10 for user traffic and 200 for OpenFlow), configures and starts relay and dhcp servers, and starts floodlight controller and ManagementLayer application code.
-
-Connection commands puts up eth1 interface in each client. This is an important step in order to application server code recognises the MAC of new clients. Then, you can give them permissions to communicate with AndroidClient.py application.
+OVS s1 and s2 represent the Banana Pi connection.
 
 The following diagram explains better the scenario:
-[Diagrama]
+![Floodlight_scenario](https://github.com/carlosv5/GREDOS/blob/master/img/floodlight_scenario.png)
 
-In the research Project, we develop this scenario using optical techonologies, it can be added as transport:
-![Pox_nofiber](https://github.com/carlosv5/GREDOS/blob/master/img/fl_scenario_fiber.png )
+In the research project, we develop this scenario using optical techonologies, it can be added as transport:
+![Floodlight_fiber](https://github.com/carlosv5/GREDOS/blob/master/img/floodlight_fiber.png)
