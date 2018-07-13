@@ -1,32 +1,19 @@
 # Banana Pi configuration
 
 ***
-This scenario deploy clients and cloud side except from the Banana Pi (physical). Uses the GREDOS project's network application in Floodlight as SDN controller.
+It is really important to configure correctly the Banana Pi residential gateway. 
 
-The purpose of this scenario is understanding the concept of the project using a complex SDN controller application developed in Java for Floodlight and the connections with Banana Pi Residential Gateway. It also addes the ManagementLayer code to run the server side of client's applications.
+You have to download the ISO image and install it on the Banana Pi or download the Bananian OS and install the required things. [TODO-Upload image and configuration file]
 
-It is necessary to download the filesystem and place it in filesystems/rootfs_lxc64_sdn. [TODO]
+Once installed, there is a script in /root to configure the system with a traffic VLAN ID and OpenFlow VLAN ID. When you have them, you only have to connect two adapters to the Banana Pi, eth1 must be the connection with WAN network, and eth2 the connection with clients. So, you must be careful to connect correctly the scenario.
 
-In order to start this scenario, follow these commands:
-* Create the scenario: `sudo vnx -f floodlight_scenario.xml -v -t`
-* Configure scenario: `sudo vnx -f floodlight_scenario.xml -x start-all`
-* Up interfaces in clients:
-     1. `sudo vnx -f floodlight_scenario.xml -x up-c1`
-     1. `sudo vnx -f floodlight_scenario.xml -x up-c2`
-     1. `sudo vnx -f floodlight_scenario.xml -x up-c3`
+When Pox controller is used, the network configuration of Banana Pi is the following:
+![Pox_bananaPi](https://github.com/carlosv5/GREDOS/blob/master/img/pox_bananapi.png)
 
-When you create the scenario, vnx deploys the following architecture:
-![Floodlight_vnx](https://github.com/carlosv5/GREDOS/blob/master/img/floodlight_vnx.png)
+When floodlight controller is used, the network configuration of Banana Pi is the following:
+![Pox_bananaPi](https://github.com/carlosv5/GREDOS/blob/master/img/fl_bananapi.png)
 
-The VMs of the scenario are LXC and they are:
-* Cloud: it has the routing, DHCP Relay, NAT, ManagementLayer of apps and SDN Floodlight controller functions.
-* Dhcp: it has DHCP function in order to give IP to clients in residential network.
-* Clients: residential network clients.
+The main difference between them is that with Pox controller SDN, you have to manage the Traffic VLAN ID in Banana Pi OVS. With Floodlight, the controller teaches the OVS how to do it by itself.
 
-OVS s1 and s2 represent the Banana Pi connection.
-
-The following diagram explains better the scenario:
-![Floodlight_scenario](https://github.com/carlosv5/GREDOS/blob/master/img/floodlight_scenario.png)
-
-In the research project, we develop this scenario using optical techonologies, it can be added as transport:
-![Floodlight_fiber](https://github.com/carlosv5/GREDOS/blob/master/img/floodlight_fiber.png)
+In both of them, there is a backup pox controller running in Banana Pi to avoid the possiliby of losing connection between client's systems if the connection with controller is down.
+  
