@@ -1,7 +1,7 @@
 # Scenario 1: Pox as SDN controller and Banana Pi as Residential Gateway
 
 ***
-This scenario deploy clients and cloud side except from the Banana Pi (physical). Uses the module l2_learning of Pox as SDN controller.
+This scenario deploys clients and cloud side except from the Banana Pi (physical). Uses the module l2_learning of Pox as SDN controller.
 
 The purpose of this scenario is understanding the concept of the project with a simple SDN controller as Pox. The module l2_learning only floods the traffic in OVS when the switch doesn't recognize the destination.
 
