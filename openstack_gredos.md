@@ -52,7 +52,9 @@ The scenario with OSM Server is:
 ![osm_scenario](https://github.com/carlosv5/GREDOS/blob/master/img/osm_scenario.png)
 
 The vMANDO desployed in OpenStack is:
-![openstack_osm](https://github.com/carlosv5/GREDOS/blob/master/img/openstack_osm.png)
+
+<img src="https://github.com/carlosv5/GREDOS/blob/master/img/openstack_osm.png" width="60%">
+
 
 
 
