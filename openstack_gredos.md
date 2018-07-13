@@ -35,10 +35,10 @@ The vMANDO desployed in OpenStack is:
 ![openstack_manually](https://github.com/carlosv5/GREDOS/blob/master/img/openstack_manually.png)
 
 2. Using Tacker
+* In this case, you have to log in in OpenStack with Tacker - xxxx
 * Install module Tacker: `sudo vnx -f openstack_gredos.xml -x install-tacker`
 * Create vMANDO: `sudo vnx -f openstack_gredos.xml -x install-tacker`
 * Destroy vMANDO: `sudo vnx -f openstack_gredos.xml -x destroy-tacker`
-In this case, you have to log in in OpenStack with Tacker - xxxx
 
 3. Using Open Source Mano
 * create vMANDO networks (previous to OSM deployment): `sudo vnx -f openstack_gredos.xml -x create-vMando`
