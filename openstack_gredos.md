@@ -26,7 +26,7 @@ Now, you have to deploy the vMANDO. A vMANDO is shown in the following picture.
 
 There are three different ways to deploy a vMANDO:
 
-1. Mannually
+1. Manually
 * Create vMANDO: `sudo vnx -f openstack_gredos.xml -x create-gredos-scenario`
 * Destroy vMANDO: `sudo vnx -f openstack_gredos.xml -x destroy-gredos-scenario`
 
