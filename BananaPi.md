@@ -9,12 +9,12 @@ Once installed, there is a script in [/root/config_bananapi.py](https://github.c
 
 When Pox controller is used, the network configuration of Banana Pi is the following:
 <p align="center">
-<img src="https://github.com/carlosv5/GREDOS/blob/master/img/pox_bananapi.png" width="50%">
+<img src="https://github.com/carlosv5/GREDOS/blob/master/img/pox_bananapi.png" width="70%">
 </p>
 
 When floodlight controller is used, the network configuration of Banana Pi is the following:
 <p align="center">
-<img src="https://github.com/carlosv5/GREDOS/blob/master/img/fl_bananapi.png" width="50%">
+<img src="https://github.com/carlosv5/GREDOS/blob/master/img/fl_bananapi.png" width="70%">
 </p>
 
 The main difference between them is that with Pox controller SDN, you have to manage the Traffic VLAN ID in Banana Pi OVS. With Floodlight, the controller teaches the OVS how to do it by itself.
