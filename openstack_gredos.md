@@ -11,6 +11,7 @@ The following diagram explains the scenario:
 ![openstack_scenario](https://github.com/carlosv5/GREDOS/blob/master/img/op_scenario.png)
 
 In order to start this scenario, follow these commands:
+* Log in in OpenStack with admin - xxxx
 * Create the scenario: `sudo vnx -f openstack_gredos.xml -v -t`
 * Configure scenario: `sudo vnx -f openstack_gredos.xml -x start-all`
 * Load OpenStack images in Glance: `sudo vnx -f openstack_gredos.xml -x load-img`
@@ -37,6 +38,7 @@ The vMANDO desployed in OpenStack is:
 * Install module Tacker: `sudo vnx -f openstack_gredos.xml -x install-tacker`
 * Create vMANDO: `sudo vnx -f openstack_gredos.xml -x install-tacker`
 * Destroy vMANDO: `sudo vnx -f openstack_gredos.xml -x destroy-tacker`
+In this case, you have to log in in OpenStack with Tacker - xxxx
 
 3. Using Open Source Mano
 * create vMANDO networks (previous to OSM deployment): `sudo vnx -f openstack_gredos.xml -x create-vMando`
