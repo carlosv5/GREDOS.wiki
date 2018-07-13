@@ -1,7 +1,7 @@
-# Floodlight virtual scenario
+# Scenario 2: Floodlight as SDN controller and OVS as Residential Gateway
 
 ***
-this scenario deploy clients and cloud side and the residential gateway OVS. Uses the GREDOS project's network application in Floodlight as SDN controller.
+This scenario deploys clients and cloud side and the residential gateway OVS. Uses the GREDOS project's network application in Floodlight as SDN controller.
 
 The purpose of this scenario is understanding the concept of the project using a complex SDN controller application developed in Java for Floodlight. It also addes the ManagementLayer code to run the server side of client's applications.
 
@@ -19,8 +19,6 @@ When you create the scenario, vnx deploys the following architecture:
 ![Floodlight_all_virtual_vnx](https://github.com/carlosv5/GREDOS/blob/master/img/floodlight_v_vnx.png)
 
 The VMs of the scenario are LXC and they are:
-* Cloud: it has the routing, DHCP Relay, NAT and SDN Floodlight controller functions.
+* Cloud: it has the routing, DHCP Relay, NAT, ManagementLayer of apps and SDN Floodlight controller functions.
 * Dhcp: it has DHCP function in order to give IP to clients in residential network.
 * Clients: residential network clients.
-
-Connection commands puts up eth1 interface in each client. This is an important step in order to application server code recognises the MAC of new clients. Then, you can give them permissions to communicate with AndroidClient.py application.
