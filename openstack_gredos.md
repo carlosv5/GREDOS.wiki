@@ -8,7 +8,9 @@ This scenario is the closer solution to the one proposed by GREDOS proyect. It u
 It is necessary to download the filesystem and place it in filesystems/rootfs_lxc64_sdn. [TODO]
 
 The following diagram explains the scenario:
-![openstack_scenario](https://github.com/carlosv5/GREDOS/blob/master/img/op_scenario.png)
+<p align="center">
+<img src="https://github.com/carlosv5/GREDOS/blob/master/img/op_scenario.png">
+</p>
 
 In order to start this scenario, follow these commands:
 * Log in in OpenStack with admin - xxxx
@@ -22,7 +24,9 @@ In order to start this scenario, follow these commands:
 * Create client's scenario: `sudo vnx -f openstack_clients_scenario.xml -v -t`
 
 Now, you have to deploy the vMANDO. A vMANDO is shown in the following picture. 
-![vMANDO](https://github.com/carlosv5/GREDOS/blob/master/img/vMANDO.png)
+<p align="center">
+<img src="https://github.com/carlosv5/GREDOS/blob/master/img/vMANDO.png">
+</p>
 
 
 There are three different ways to deploy a vMANDO:
@@ -32,7 +36,9 @@ There are three different ways to deploy a vMANDO:
 * Destroy vMANDO: `sudo vnx -f openstack_gredos.xml -x destroy-gredos-scenario`
 
 The vMANDO desployed in OpenStack is:
-![openstack_manually](https://github.com/carlosv5/GREDOS/blob/master/img/openstack_manually.png)
+<p align="center">
+<img src="https://github.com/carlosv5/GREDOS/blob/master/img/openstack_manually.png">
+</p>
 
 2. Using Tacker
 * In this case, you have to log in in OpenStack with Tacker - xxxx
@@ -48,14 +54,20 @@ The vMANDO desployed in OpenStack is:
 
 Here, the vMANDO is simplified in the following way:
 
-![vMANDOsim](https://github.com/carlosv5/GREDOS/blob/master/img/vMANDOsim.png)
+<p align="center">
+<img src="https://github.com/carlosv5/GREDOS/blob/master/img/vMANDOsim.png">
+</p>
 
 The scenario with OSM Server is:
-![osm_scenario](https://github.com/carlosv5/GREDOS/blob/master/img/osm_scenario.png)
+<p align="center">
+<img src="https://github.com/carlosv5/GREDOS/blob/master/img/osm_scenario.png">
+</p>
 
 The vMANDO desployed in OpenStack is:
 
+<p align="center">
 <img src="https://github.com/carlosv5/GREDOS/blob/master/img/openstack_osm.png" width="60%">
+</p>
 
 
 
