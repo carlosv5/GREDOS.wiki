@@ -1,1 +1,59 @@
-Openstack GREDOS
+# Scenario 4: OpenStack as ISP Cloud
+
+***
+This scenario deploy cloud and client sides except from the Banana Pi (physical). Cloud side is deployed with OpenStack.
+
+This scenario is the closer solution to the one proposed by GREDOS proyect. It uses the same Floodlight controller as previous scenarios and Management Layer and it adds the ISP cloud with OpenStack.
+
+It is necessary to download the filesystem and place it in filesystems/rootfs_lxc64_sdn. [TODO]
+
+The following diagram explains the scenario:
+![openstack_scenario](https://github.com/carlosv5/GREDOS/blob/master/img/op_scenario.png)
+
+In order to start this scenario, follow these commands:
+* Create the scenario: `sudo vnx -f openstack_gredos.xml -v -t`
+* Configure scenario: `sudo vnx -f openstack_gredos.xml -x start-all`
+* Load OpenStack images in Glance: `sudo vnx -f openstack_gredos.xml -x load-img`
+* Create GREDOS instance's image: `sudo vnx -f openstack_gredos.xml -x create-img`
+* Load GREDOS instance's image if you have it created in controller in /tmp/images/: `sudo vnx -f openstack_gredos.xml -x create-img-local`
+* Create management VLAN (if needed) network: `sudo vnx -f openstack_gredos.xml -x vlan-net`
+
+* Create client's scenario: `sudo vnx -f openstack_clients_scenario.xml -v -t`
+
+Now, you have to deploy the vMANDO. A vMANDO is shown in the following picture. 
+![vMANDO](https://github.com/carlosv5/GREDOS/blob/master/img/vMANDO.png)
+
+
+There are three different ways to deploy a vMANDO:
+
+1. Mannually
+* Create vMANDO: `sudo vnx -f openstack_gredos.xml -x create-gredos-scenario`
+* Destroy vMANDO: `sudo vnx -f openstack_gredos.xml -x destroy-gredos-scenario`
+
+The vMANDO desployed in OpenStack is:
+![openstack_manually](https://github.com/carlosv5/GREDOS/blob/master/img/openstack_manually.png)
+
+2. Using Tacker
+* Install module Tacker: `sudo vnx -f openstack_gredos.xml -x install-tacker`
+* Create vMANDO: `sudo vnx -f openstack_gredos.xml -x install-tacker`
+* Destroy vMANDO: `sudo vnx -f openstack_gredos.xml -x destroy-tacker`
+
+3. Using Open Source Mano
+* create vMANDO networks (previous to OSM deployment): `sudo vnx -f openstack_gredos.xml -x create-vMando`
+* Remove connection with OSM Server if created: ./scripts/del-connection
+* Create connection with OSM Server: ./scripts/create-connection IP_OSM_Server
+* Deploy the network service of GREDOS project in OSM server [TODO]
+
+Here, the vMANDO is simplified in the following way:
+
+![vMANDOsim](https://github.com/carlosv5/GREDOS/blob/master/img/vMANDOsim.png)
+
+The scenario with OSM Server is:
+![osm_scenario](https://github.com/carlosv5/GREDOS/blob/master/img/osm_scenario.png)
+
+The vMANDO desployed in OpenStack is:
+![openstack_osm](https://github.com/carlosv5/GREDOS/blob/master/img/openstack_osm.png)
+
+
+
+                
