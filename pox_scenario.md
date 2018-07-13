@@ -16,7 +16,9 @@ In order to start this scenario, follow these commands:
      1. `sudo vnx -f pox_scenario.xml -x connect-c3`
 
 When you create the scenario, vnx deploys the following architecture:
-![Pox_vnx](https://github.com/carlosv5/GREDOS/blob/master/img/pox_vnx.png)
+<p align="center">
+<img src="https://github.com/carlosv5/GREDOS/blob/master/img/pox_vnx.png">
+</p>
 
 The VMs of the scenario are LXC and they are:
 * Cloud: it has the routing,NAT and SDN controller functions.
@@ -26,7 +28,11 @@ The VMs of the scenario are LXC and they are:
 OVS s1 and s2 represent the Banana Pi connection
 
 The following diagram explains better the scenario:
-![Pox_nofiber](https://github.com/carlosv5/GREDOS/blob/master/img/pox_scenario_nofiber.png)
+<p align="center">
+<img src="https://github.com/carlosv5/GREDOS/blob/master/img/pox_scenario_nofiber.png">
+</p>
 
 In the research Project, we develop this scenario using optical techonologies, it can be added as transport:
-![Pox_nofiber](https://github.com/carlosv5/GREDOS/blob/master/img/pox_scenario_fiber.png)
+<p align="center">
+<img src="https://github.com/carlosv5/GREDOS/blob/master/img/pox_scenario_fiber.png">
+</p>
