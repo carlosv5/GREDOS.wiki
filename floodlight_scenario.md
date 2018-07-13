@@ -16,7 +16,9 @@ In order to start this scenario, follow these commands:
      1. `sudo vnx -f floodlight_scenario.xml -x up-c3`
 
 When you create the scenario, vnx deploys the following architecture:
-![Floodlight_vnx](https://github.com/carlosv5/GREDOS/blob/master/img/floodlight_vnx.png)
+<p align="center">
+<img src="https://github.com/carlosv5/GREDOS/blob/master/img/floodlight_vnx.png">
+</p>
 
 The VMs of the scenario are LXC and they are:
 * Cloud: it has the routing, DHCP Relay, NAT, ManagementLayer of apps and SDN Floodlight controller functions.
@@ -26,7 +28,11 @@ The VMs of the scenario are LXC and they are:
 OVS s1 and s2 represent the Banana Pi connection.
 
 The following diagram explains better the scenario:
-![Floodlight_scenario](https://github.com/carlosv5/GREDOS/blob/master/img/floodlight_scenario.png)
+<p align="center">
+<img src="https://github.com/carlosv5/GREDOS/blob/master/img/floodlight_scenario.png">
+</p>
 
 In the research project, we develop this scenario using optical techonologies, it can be added as transport:
-![Floodlight_fiber](https://github.com/carlosv5/GREDOS/blob/master/img/floodlight_fiber.png)
+<p align="center">
+<img src="https://github.com/carlosv5/GREDOS/blob/master/img/floodlight_fiber.png">
+</p>
