@@ -22,3 +22,8 @@ The VMs of the scenario are LXC and they are:
 * Cloud: it has the routing, DHCP Relay, NAT, ManagementLayer of apps and SDN Floodlight controller functions.
 * Dhcp: it has DHCP function in order to give IP to clients in residential network.
 * Clients: residential network clients.
+
+The OVS s1 is the virtual virtualized Banana Pi and runs in the host.
+
+The following diagram explains better the scenario: 
+![Floodlight_all_virtual_scenario](https://github.com/carlosv5/GREDOS/blob/master/img/floodlight_v_scenario.png)
