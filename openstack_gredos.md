@@ -49,8 +49,8 @@ The vMANDO desployed in OpenStack is:
 3. Using Open Source Mano
 * create vMANDO networks (previous to OSM deployment): `sudo vnx -f openstack_gredos.xml -x create-vMando`
 * Install OSM in the same server or another server and connect them -> [OSM Installation](https://osm.etsi.org/wikipub/index.php/OSM_Release_THREE). If you need [help to connect two servers with GRE Tunnel](https://github.com/carlosv5/Connection-Servers-Scenario). If you install it in another server:
-   * Remove connection with OSM Server if created: ./scripts/del-connection
-   * Create connection with OSM Server: ./scripts/create-connection IP_OSM_Server
+   * Remove connection with OSM Server if created: `./openstack_scenario/scripts/del-connection`
+   * Create connection with OSM Server: `./openstack_scenario/scripts/create-connection IP_OSM_Server`
 * Deploy the network service of GREDOS project in OSM server [TODO]
 
 Here, the vMANDO is simplified in the following way:
