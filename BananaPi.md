@@ -1,7 +1,7 @@
 # Banana Pi configuration
 
 ***
-It is really important to configure correctly the Banana Pi residential gateway. 
+It is really important to configure correctly the Banana Pi residential gateway. In Banana Pi, we use USB-Ethernet adapters in order to have more Network Interface Cards and to avoid problems with the internal switch that it has.
 
 You have to download the Bananian OS and install the required things following these steps:
 * Erase MicroSD using dd command (be careful): `dd ` (http://wiki.lemaker.org/BananaPro/Pi:Making_a_bootable_.img_image_file)
