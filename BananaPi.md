@@ -6,6 +6,7 @@ It is really important to configure correctly the Banana Pi residential gateway.
 You have to download the Bananian OS and install the required things following these steps:
 * Erase MicroSD using dd command (be careful) or application disks (http://wiki.lemaker.org/BananaPro/Pi:Making_a_bootable_.img_image_file)
 * Download Bnanian latest OS: `wget https://dl.bananian.org/releases/bananian-latest.zip`
+* Install Bananian with dd comand in Banana Pi's microSD (be careful): `sudo dd if=bananian-latest.zip.2 of=/dev/rdiskNUMBER bs=1M`
 * Insert microSD in Banana Pi and configure Internet connection
 * Download Project's repository: `git clone https://github.com/carlosv5/GREDOS`
 * Run configuration script  `./GREDOS/openstack_scenario/scripts/bananapi/configuration.sh` (Aprox 40 min)
