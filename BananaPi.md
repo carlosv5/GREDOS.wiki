@@ -8,12 +8,12 @@ You have to download the Bananian OS and install the required things following t
 * Download Bnanian latest OS: `wget https://dl.bananian.org/releases/bananian-latest.zip`
 * Install Bananian with dd comand in Banana Pi's microSD (be careful): `sudo dd if=bananian-latest.zip.2 of=/dev/rdiskNUMBER bs=1M`
 * Resize the partition of the device to all the space available in microSD
-* Insert microSD in Banana Pi and configure Internet connection
+* Insert microSD in Banana Pi (root-pi)and configure Internet connection. To configure Internet connection you can change /etc/network/interfaces to add new interfaces. One you have finish these steps, comment the lines you have added
 * Download Project's repository: `git clone https://github.com/carlosv5/GREDOS`
 * Run configuration script  `./GREDOS/openstack_scenario/scripts/bananapi/configuration.sh` (Aprox 40 min)
 * Once here you only have to connect two adapters to the Banana Pi, eth1 must be the connection with WAN network, and eth2 the connection with clients. So, you must be careful to connect correctly the scenario.
 * Run network configuration script to configure the system with a traffic VLAN ID and OpenFlow VLAN ID: `python /root/config_bananapi.py`
-* Reboot the Banana Pi `reboot`
+* Reboot the Banana Pi `reboot` (root-xxxx)
 
 When Pox controller is used, the network configuration of Banana Pi is the following:
 <p align="center">
