@@ -51,7 +51,7 @@ The vMANDO desployed in OpenStack is:
 * Install OSM in the same server or another server and connect them -> [OSM Installation](https://osm.etsi.org/wikipub/index.php/OSM_Release_THREE). If you need [help to connect two servers with GRE Tunnel](https://github.com/carlosv5/Connection-Servers-Scenario). If you install it in another server:
    * Remove connection with OSM Server if created: `./openstack_scenario/scripts/del-connection`
    * Create connection with OSM Server: `./openstack_scenario/scripts/create-connection IP_OSM_Server`
-* Deploy the network service of GREDOS project in OSM server [TODO]
+* Deploy the network service of GREDOS project in OSM server (Default: admin-admin)
    * Open the Web Interface: https://IP_OSM_Server:8443
    * In catalog add [NFVDs](https://github.com/carlosv5/GREDOS/tree/master/osm/NFVDs) and [NSDs](https://github.com/carlosv5/GREDOS/tree/master/osm/NSDs)
    * In Web Interface: launchpad/Instantiate select GREDOS simplified descriptor, configure parameters and deploy it
