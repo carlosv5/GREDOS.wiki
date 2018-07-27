@@ -3,7 +3,7 @@
 ***
 This scenario deploy clients side except from the Banana Pi (physical). Beware of interfaces connections. It must run with OpenStack scenario at the same time.
 
-It is necessary to download the filesystem and place it in filesystems/rootfs_lxc64_sdn. [Add instrucctions to download filesystem]
+To create the filesystem of the clients's containers, you have to run the script create-rootfs_GREDOS in filesystems folder
 
 In order to start this scenario, follow these commands:
 * Create the scenario: `sudo vnx -f openstack_clients_scenario.xml -v -t`
@@ -11,10 +11,6 @@ In order to start this scenario, follow these commands:
      1. `sudo vnx -f floodlight_scenario.xml -x up-c1`
      1. `sudo vnx -f floodlight_scenario.xml -x up-c2`
      1. `sudo vnx -f floodlight_scenario.xml -x up-c3`
-<<<<<<<<<<<<<<<TODO: HAY QUE AÑADIR ESTOS COMANDOS AL XML>>>>>>>>>>>>>>
-
-When you create the scenario, vnx deploys the following architecture:
-[Insert VNX show-map]
 
 The VMs of the scenario are LXC and are:
 * Clients: residential network clients.
