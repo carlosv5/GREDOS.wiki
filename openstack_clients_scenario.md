@@ -19,4 +19,3 @@ Connection commands puts up eth1 interface in each client. This is an important 
 
 In the research Project, we develop this scenario using optical techonologies, it can be added as transport:
 ![Openstack](https://github.com/carlosv5/GREDOS/blob/master/img/openstack.png)
-<<<<<<<<<<CAMBIARLO REMARCANDO ESTA PARTE>>>>>>>>>>>>>>>
