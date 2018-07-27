@@ -5,7 +5,7 @@ This scenario deploys clients and cloud side except from the Banana Pi (physical
 
 The purpose of this scenario is understanding the concept of the project with a simple SDN controller as Pox. The module l2_learning only floods the traffic in OVS when the switch doesn't recognize the destination.
 
-It is necessary to download the filesystem and place it in filesystems/rootfs_lxc64_sdn. [TODO]
+To create the filesystem of the containers, you have to run the script create-rootfs_GREDOS in filesystems folder
 
 In order to start this scenario, follow these commands:
 * Create the scenario: `sudo vnx -f pox_scenario.xml -v -t`
