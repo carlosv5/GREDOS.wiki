@@ -5,8 +5,6 @@ This scenario deploy cloud and client sides except from the Banana Pi (physical)
 
 This scenario is the closer solution to the one proposed by GREDOS proyect. It uses the same Floodlight controller as previous scenarios and Management Layer and it adds the ISP cloud with OpenStack.
 
-It is necessary to download the filesystem and place it in filesystems/rootfs_lxc64_sdn. [TODO]
-
 The following diagram explains the scenario:
 <p align="center">
 <img src="https://github.com/carlosv5/GREDOS/blob/master/img/op_scenario.png">
