@@ -5,7 +5,7 @@ This scenario deploys clients and cloud side and the residential gateway OVS. Us
 
 The purpose of this scenario is understanding the concept of the project using a complex SDN controller application developed in Java for Floodlight. It also addes the ManagementLayer code to run the server side of client's applications.
 
-It is necessary to download the filesystem and place it in filesystems/rootfs_lxc64_sdn. [TODO]
+To create the filesystem of the containers, you have to run the script create-rootfs_GREDOS in filesystems folder
 
 In order to start this scenario, follow these commands:
 * Create the scenario: `sudo vnx -f floodlight_all_virtual_scenario.xml -v -t`
