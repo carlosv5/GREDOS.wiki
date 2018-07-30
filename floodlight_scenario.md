@@ -36,3 +36,5 @@ In the research project, we develop this scenario using optical techonologies, i
 <p align="center">
 <img src="https://github.com/carlosv5/GREDOS/blob/master/img/floodlight_fiber.png">
 </p>
+
+** You have to put the folder floodlight-java8 with the application floodlight code in the folder others in order to run the scenario. It will be available to download soon :)
