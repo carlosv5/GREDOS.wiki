@@ -33,4 +33,4 @@ The following diagram explains better the scenario:
 </p>
 
 
-** You have to put the folder floodlight-java8 with the application floodlight code in the folder others in order to run the scenario
+** You have to put the folder floodlight-java8 with the application floodlight code in the folder others in order to run the scenario. It will be available to download soon :)
