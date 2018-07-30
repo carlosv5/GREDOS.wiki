@@ -31,3 +31,6 @@ The following diagram explains better the scenario:
 <p align="center">
 <img src="https://github.com/carlosv5/GREDOS/blob/master/img/floodlight_v_scenario.png">
 </p>
+
+
+** You have to put the folder floodlight-java8 with the application floodlight code in the folder others in order to run the scenario
