@@ -73,6 +73,6 @@ The vMANDO deployed in OpenStack is:
 </p>
 
 
-
+** You have to put the folder floodlight-java8 with the application floodlight code in the folder others in order to run the scenario. It will be available to download soon :)
 
                 
